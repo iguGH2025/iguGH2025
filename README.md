@@ -1,4 +1,4 @@
-# IGÜ Yazılım Mühendisliği Topluluk Projeleri
+# IGU Yazılım Mühendisliği Topluluk Projeleri
 
 - 📍 İstanbul Gelişim Üniversitesi
 - 🎓 Mühendislik ve Mimarlık Fakültesi – Yazılım Mühendisliği Bölümü
