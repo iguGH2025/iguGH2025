@@ -1,8 +1,8 @@
 # IGÜ Yazılım Mühendisliği Topluluk Projeleri
 
-📍 İstanbul Gelişim Üniversitesi
-🎓 Mühendislik ve Mimarlık Fakültesi – Yazılım Mühendisliği Bölümü
-🗓️ 2025 Güz Dönemi
+- 📍 İstanbul Gelişim Üniversitesi
+- 🎓 Mühendislik ve Mimarlık Fakültesi – Yazılım Mühendisliği Bölümü
+- 🗓️ 2025 Güz Dönemi
 
 ## Hakkında
 
