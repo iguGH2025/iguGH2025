@@ -8,6 +8,9 @@
 
 Bu GitHub hesabı, İstanbul Gelişim Üniversitesi Yazılım Mühendisliği öğrencilerinin C dili başta olmak üzere programlama derslerinde yaptıkları uygulamalı projeleri bir araya getirmek amacıyla oluşturulmuştur.
 
+> [!IMPORTANT]
+> Bu hesap, hiç bir İGÜ resmi kuruluşu tarafından oluşturulmamış, öğrencilerin bir araya gelerek ortak projeler geliştirme amacı ile açılmıştır.
+
 ---
 
 ### Canlı Metri̇kler (Otomatik Güncellenir)
