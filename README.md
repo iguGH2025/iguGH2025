@@ -2,7 +2,7 @@
 
 - 📍 İstanbul Gelişim Üniversitesi
 - 🎓 Mühendislik ve Mimarlık Fakültesi – Yazılım Mühendisliği Bölümü
-- 🗓️ 2025 Güz Dönemi
+- 🗓️ 2025-2026 Güz Dönemi
 
 ## Hakkında
 
